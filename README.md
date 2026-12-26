@@ -127,6 +127,15 @@ If you use Mivia-IWDD-500 in scientific work, please cite:
   pages     = {539--548},
   year      = {2026}
 }
+
+@InProceedings{greco2027evolution,
+    author    = {Greco, Antonio and Ricciardi, Andrea Vincenzo and Sansone, Carlo and Vento, Bruno},
+    title     = {The Evolution of Illegal Waste Dumping Detection in the Age of Foundation Models},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+    month     = {January},
+    year      = {2027},
+    pages     = {68--78}
+}
 ```
 
 <!-- TODO: add a "License" section here once the terms of use are decided (e.g. a Creative Commons license), and add a LICENSE file to the repository. -->
