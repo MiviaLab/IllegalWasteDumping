@@ -123,18 +123,17 @@ If you use Mivia-IWDD-500 in scientific work, please cite:
 @inproceedings{bouwmans2026illegal,
   title     = {Illegal waste dumping detection},
   author    = {Bouwmans, Thierry and Greco, Antonio and Pierard, Sebastien and Ricciardi, Andrea Vincenzo and Sansone, Carlo and Van Droogenbroeck, Marc and Vento, Bruno},
-  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
   pages     = {539--548},
   year      = {2026}
 }
 
-@InProceedings{greco2027evolution,
-    author    = {Greco, Antonio and Ricciardi, Andrea Vincenzo and Sansone, Carlo and Vento, Bruno},
-    title     = {The Evolution of Illegal Waste Dumping Detection in the Age of Foundation Models},
-    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
-    month     = {January},
-    year      = {2027},
-    pages     = {68--78}
+@inproceedings{greco2027evolution,
+  author    = {Greco, Antonio and Ricciardi, Andrea Vincenzo and Sansone, Carlo and Vento, Bruno},
+  title     = {The Evolution of Illegal Waste Dumping Detection in the Age of Foundation Models},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+  pages     = {68--78}
+  year      = {2027},
 }
 ```
 
